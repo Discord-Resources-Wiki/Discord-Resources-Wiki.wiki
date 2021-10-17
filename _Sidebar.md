@@ -1,8 +1,7 @@
-#Homepage
+# Homepage
+
+Hi
+
+[Test](https://www.google.com)
 
 ---
-
-Can be found on 
-
-[![Test](https://www.google.com)
-
