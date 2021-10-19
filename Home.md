@@ -6,5 +6,5 @@
 
 # [[Resources]]
 
-# [[Contributors & Contribution]]
+# [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
