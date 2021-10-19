@@ -6,3 +6,8 @@ We want to thank: \
 **Ethan Modderton, Jr. Esq.#3333** (337104786593939456) - Documentation Organizer\
 **Graphic/Aphriu#3737** (287711497118023692) - Resources Researcher / Documentation Organizer \
 **Rydix#1726** (755792681313108018) - *I had this idea and did all of the above* 
+
+
+# Contribution
+Found an error or a typo? have a good resource that fits this list? Become a contributor on be on the glorious list of contributors above! \
+To contribute, you are more then welcome to PR this wiki or send a DM to Rydix#1726 (755792681313108018) in order to edit the wiki, and yourself into the list.
