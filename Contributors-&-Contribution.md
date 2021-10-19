@@ -9,5 +9,5 @@ We want to thank: \
 
 
 # Contribution
-Found an error or a typo? have a good resource that fits this list? Become a contributor on be on the glorious list of contributors above! \
-To contribute, you are more then welcome to PR this wiki or send a DM to Rydix#1726 (755792681313108018) in order to edit the wiki, and yourself into the list.
+Found an error or a typo? Have a good resource that fits this list? Become a contributor on be on the glorious list of contributors above! \
+To contribute, you are more than welcome to PR this wiki or send a DM to Rydix#1726 (755792681313108018) in order to edit the wiki, and yourself into the list.
