@@ -1,6 +1,6 @@
 # Contributors 
 This project took more than one set of hands, and we are proud to have this team of contributors who helped us with this project!
-We want to thank: \ 
+We want to thank:\ 
 **DEX#0001** (347727875266576395) - Wiki Architect \
 **DyDestroyer#1027** (363481883369013259) - Documentation Organizer\
 **Ethan Modderton, Jr. Esq.#3333** (337104786593939456) - Documentation Organizer\
