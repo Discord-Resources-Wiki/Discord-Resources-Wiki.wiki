@@ -3,7 +3,7 @@
 ## So what is this thing?
 
 For a while now I (Rydix#1726) have been looking for a good resources list that will have everything I, and every discord user needs. 
-From basic pages to advanced utilities, a list that all discord users, from beginners to proficient, will find useful. \ 
+From basic pages to advanced utilities, a list that all discord users, from beginners to proficient, will find useful.
 *But I couldn’t find one.* \
 So I poked some friends who know their ways around discord, and together we created this amazing **Discord Resources GitHub Wiki**! _(wew that is a long name)_. \
 This project you see here took months of research and organization to become what it is today, and we really hope you’d find it useful.  
@@ -13,8 +13,8 @@ You can see all the different topics we covered in this project below, as well a
 ## Disclaimer 
 We don’t own anything in this GitHub. All credits to creators are listed at the “credits” section of each link. \
 If we didn't find the owner in neither Discord nor GitHub, there will be no credits. **Please send a message to Rydix#1726 if you deserve credit.** \
-Official links are credited to discord. \ 
-We are not affiliated with discord in any way.
+Official links are credited to discord. \
+We are not affiliated with Discord in any way.
 
 ## Personal Note
 While we don't own anything in this Wiki, we would really appreciate it you could credit us if you use this resources list anywhere! \
