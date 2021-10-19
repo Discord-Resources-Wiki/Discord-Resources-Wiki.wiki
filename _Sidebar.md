@@ -1,7 +1,9 @@
-# Homepage
+# Wiki Navigation 
 
-Hi
+## [About](https://github.com/rydixulous/Discord-Resources-n-More/wiki/About)
 
-[Test](https://www.google.com)
+## [Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources)
+
+## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
 ---
