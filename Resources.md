@@ -310,7 +310,7 @@ __Credit:__ meew0#9811 (66237334693085184)
 ### **Zeppelin**
 > __Description:__ Zeppelin is a private moderation bot for Discord, designed with large servers and reliability in mind. \
 __Link(s):__ \
-Site: [Zeppelin](https://zeppelin.gg/) \
+[Zeppelin Website](https://zeppelin.gg/) \
 [Github](https://github.com/Dragory/ZeppelinBot) \
 [Compendium](https://github.com/dexbiobot/Zeppelin#zep-by-dex) \
 [Setup Tool](setup-tool.zeppelin.gg) \
@@ -323,21 +323,21 @@ __Link:__ [GiselleBot](https://docs.gisellebot.com/) \
 __Credit(s):__  cycloptux#1543 (220081163660689408) | NaviKing#3820 (200987752794292224)
 
 ### **Vortex**
-> __Description:__ \ 
-Vortex is a bot designed to keep your server safe and your staff team organised. Its moderation and logging suite keep track of your members and keep your moderators accountable. Its auto-moderator capabilities also allow it to filter out certain types of behaviour without need for human intervention, lightening the load on the staff team. Finally, Vortex is designed to be fast and easy to use.
+> __Description:__  
+Vortex is a bot designed to keep your server safe and your staff team organised. Its moderation and logging suite keep track of your members and keep your moderators accountable. Its auto-moderator capabilities also allow it to filter out certain types of behaviour without need for human intervention, lightening the load on the staff team. Finally, Vortex is designed to be fast and easy to use. \
 __Link:__ [Vortex](https://github.com/jagrosh/Vortex) \
 __Credit:__ Jagrosh#4824 (113156185389092864)
 
 ### **GearBot**
-> __Description:__ Trustworthy general moderation bot. \ 
+> __Description:__ Trustworthy general moderation bot. \
 __Link(s):__ \
-[GearBot Website](https://gearbot.rocks/)
+[GearBot Website](https://gearbot.rocks/) \
 [Invite GearBot](https://discord.com/oauth2/authorize?client_id=349977940198555660&scope=bot%20applications.commands&permissions=259191598326) \
 __Credit:__ AEnterprise#4693 (106354106196570112)
 
 ### **Gaius Cicereius**
 > __Description:__ General up-to-date moderation bot with useful features. \
-__Link:__[Gaius Cicereius](https://gaiusbot.me/)
+__Link:__ [Gaius Cicereius](https://gaiusbot.me/)
 
 ### **Fire**
 > __Description:__ A good moderation and utility bot which is always up-to-date. \
