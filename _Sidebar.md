@@ -12,7 +12,8 @@
 ### [Programs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
 ### [Unofficial Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-servers)
 ### [Unofficial Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-resources)
-
+### [Bots: Information & Lists](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#bots-information--lists)
+### [Best Discord Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#best-discord-bots)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
