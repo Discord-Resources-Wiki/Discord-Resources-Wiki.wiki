@@ -61,7 +61,7 @@ __Link:__  [Discord Feedback Form](https://dis.gd/feedback)
 __Link:__ [Discord TnS](https://dis.gd/request)
 
 
-# __**Other Important Links:**__
+# __**Other Important Discord Links:**__
 
 ## **Discord Website**
 > __Description:__ Imagine a place… where links were not so long. \
@@ -123,3 +123,48 @@ __Link:__ [Stage Channel Event Types](https://cdn.discordapp.com/attachments/847
 ### **Why should you try out Stage Channels?**
 > __Description:__ An explanation of Stage Channels and why/how they can be useful in your server. \
 __Link:__ [why Should You Try Out Stage Channels?](https://cdn.discordapp.com/attachments/847724269672333323/847727607323557888/Stage_Channels_Partner_PDF.pdf)
+
+## __**Moderation**__
+
+### **Modcast Podcast** (recently affiliated)
+> __Description:__ A podcast by moderators for moderators. \
+__Link:__ [Modcast Podcast](https://modcast.network/) \
+__Credit:__ [ModPod team](https://modcast.network/meet-the-team/) 
+
+### **Discord Moderator Academy**
+> __Description:__ Discord’s official resources for moderators, written by moderators. \
+__Link:__ [Discord Moderator Academy](https://dis.gd/moderation) \
+__Credit:__ Multiple Authors (Discord Moderation Ecosystem)
+
+### **Discord Moderation Ecosystem** 
+> __Description:__ Official ecosystem for moderators to discuss moderation. \
+__Link:__ [Discord Moderation Ecosystem](https://blog.discord.com/announcing-the-discord-moderator-academy-exam-a1bcb5b9d405)
+
+### **Naviking’s Moderation Templates & Tools Documentation**
+> __Description:__ A drive file full of moderation resources. \
+__Link:__ [Naviking’s Templates and Tools Documentation](https://drive.google.com/drive/folders/1vqdEEBqqCftZgMTkgqK8sKzxtdMANu4U) \
+__Credit:__: NaviKing#3820 (200987752794292224)
+
+
+
+## __**Programs!**__
+
+### **Discord Moderation Ecosystem** 
+> __Description:__ Official ecosystem for moderators to discuss moderation. \
+__Link(s):__ [Discord Moderation Ecosystem](https://blog.discord.com/announcing-the-discord-moderator-academy-exam-a1bcb5b9d405) \
+[Discord Moderation Ecosystem Handbook](https://drive.google.com/file/d/1rCCi7UZ3BAS38T-zwBVpmTb13m8z7avW/view) \
+[Discord Moderation Ecosystem Cheat-sheet](https://drive.google.com/file/d/1ir-H91-yfskFO4wjEQCtc81ip9XErl9l/view)
+
+### **Partner Program**
+> __Description:__ As role models to all of Discord, partnered servers are communities that both our new and veteran users can use as inspiration to create their own communities. \
+__Link:__ [Discord Partner Program](https://dis.gd/partners)
+
+### **Hypesquad Events**
+> __Description:__ The place to find information and apply for the HypeSquad Events program. \
+__Link:__ [HypeSquad Events](https://dis.gd/hypesquad)
+
+### **Verification Program**
+> __Description:__ The place to find information and apply for the Verification program. \
+__Link:__ [Verification Program](https://dis.gd/verification)
+
+
