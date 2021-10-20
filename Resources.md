@@ -42,7 +42,7 @@ __Link:__ [Discord Townhall](https://discord.gg/discord-townhall)
 __Link:__ [Discord Games Lab](https://discord.gg/discordgameslab)
 
 
-# __**Official Forms:**__
+# __**Official Forms**__
 
 ## **Report Form** 
 > __Description:__ Report an issue to Discord’s Trust and Safety team. \
@@ -61,3 +61,65 @@ __Link:__  [Discord Feedback Form](https://dis.gd/feedback)
 __Link:__ [Discord TnS](https://dis.gd/request)
 
 
+# __**Other Important Links:**__
+
+## **Discord Website**
+> __Description:__ Imagine a place… where links were not so long. \
+__Link:__ [Discord Website](https://dis.gd/)
+
+## **How to Report**
+> __Description:__ A guide on how to properly report issues to discord’s Trust and Safety  team. \
+__Link:__  [How To Report](https://dis.gd/howtoreport)
+
+## **How to get user IDs** 
+> __Description:__ A guide on how to find IDs. \
+__Link:__  [How To Get User/Server/Message IDs](https://dis.gd/findmyid)
+
+## **Discord Bugs**
+> __Description:__  The official tool to look up for reported bugs. \
+__Link:__ [Discord Bugs](https://bugs.discord.com/)
+
+## **Discord Moderator Academy** 
+> __Description:__ Discord’s official resources for moderators, written by moderators. \
+__Link:__ [Discord Moderator Academy](https://dis.gd/moderation)
+
+## **Discord Branding**  
+> __Description:__ Discord’s branding assets and guidelines. \
+__Link:__ [Discord Branding](https://dis.gd/branding)
+
+## **Nitro**
+> __Description:__  Information on Nitro & Nitro Classic subscriptions. \
+__Link:__ [Nitro](https://dis.gd/nitro)
+
+## **Discord Status Page**
+> __Description:__ Provides information on the current status of the Discord services. \
+__Link:__ [Status Page](https://dis.gd/status)
+
+## **Discord Developer Docs**
+> __Description:__ The documents detailing how all types of interactions are handled, and a resource for bot developers. \
+__Link:__ [Discord Developer Docs](https://discord.dev/)
+
+## **Discord Security Bug Bounties**
+> __Description:__ The place to submit security vulnerabilities within Discord. \
+__Link:__ [Discord Security Bug Bounties](https://discord.com/security)
+
+## **Latest Transparency Report** 
+> __Description:__ The most recent update on the security team’s actions and terminations. \
+__Link:__ [Latest Transparency Report](https://discord.com/blog/discord-transparency-report-h1-2021)
+
+## **Discord’s (new) Media Kit**
+> __Description:__ Discord’s official assets. \
+__Link:__ [Discord (New) Media Kit](https://www.dropbox.com/sh/nabhhaq7kt59exr/AAB7U3f2pW-Jmvdul0yy7o-ia?dl=1)
+
+## __**Official discord PDFs**__
+### **How to Start Your Own Server**
+> __Description:__ A guide to starting your own servers. \
+__Link:__ [How To Start Your Own Server](https://cdn.discordapp.com/attachments/847724269672333323/847727389541793802/Onboarding_Self_Service_Onesheet_1.pdf)
+
+### **Stage Channel Event Types**
+> __Description:__ Ideas for types of events you can host in your server using Stage Channels. \
+__Link:__ [Stage Channel Event Types](https://cdn.discordapp.com/attachments/847724269672333323/847727472274309120/Stage_Channel_Event_Types_1_1.pdf)
+
+### **Why should you try out Stage Channels?**
+> __Description:__ An explanation of Stage Channels and why/how they can be useful in your server. \
+__Link:__ [why Should You Try Out Stage Channels?](https://cdn.discordapp.com/attachments/847724269672333323/847727607323557888/Stage_Channels_Partner_PDF.pdf)
