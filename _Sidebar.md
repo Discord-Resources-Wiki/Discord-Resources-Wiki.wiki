@@ -4,6 +4,7 @@
 
 ## [Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources)
 ### [The Basics!](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-servers)
+### [Official Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
