@@ -8,6 +8,8 @@
 ### [Official Forms](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-forms)
 ### [Other Important Links](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#other-important-links)
 ### [Official Discord PDFs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-discord-pdfs)
+### [Moderation](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
+### [Programs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
