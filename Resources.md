@@ -40,3 +40,24 @@ __Link:__ [Discord Townhall](https://discord.gg/discord-townhall)
 ## **Discord Games Lab** 
 > __Description:__ The official server for Discord's Games Lab. Come play Poker Night, Chess, or Watch Together with your friends! \
 __Link:__ [Discord Games Lab](https://discord.gg/discordgameslab)
+
+
+# __**Official Forms:**__
+
+## **Report Form** 
+> __Description:__ Report an issue to Discord’s Trust and Safety team. \
+__Link:__ [Discord Report Form](https://dis.gd/report)
+
+## **Support Form** 
+> __Description:__ Need help? Submit a request to the Discord team. \
+__Link:__  [Discord Support Form](https://dis.gd/contact)
+
+## **Feedback** 
+> __Description:__ Submit feedback to the Discord team. \
+__Link:__  [Discord Feedback Form](https://dis.gd/feedback)
+
+## **Discord Trust & Safety** 
+> __Description:__ Submit a request to Discord’s Trust & Safety team. \
+__Link:__ [Discord TnS](https://dis.gd/request)
+
+
