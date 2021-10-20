@@ -10,6 +10,7 @@
 ### [Official Discord PDFs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-discord-pdfs)
 ### [Moderation](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
 ### [Programs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
+### [Unofficial Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-servers)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
