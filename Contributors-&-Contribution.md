@@ -4,7 +4,7 @@ We want to thank: \
 **DEX#0001** (347727875266576395) - Wiki Architect \
 **DyDestroyer#1027** (363481883369013259) - Documentation Organizer\
 **Ethan Modderton, Jr. Esq.#3333** (337104786593939456) - Documentation Organizer\
-**odin#0110 (378537973215657984) - Documentation Organizer \
+**odin#0110** (378537973215657984) - Documentation Organizer \
 **Graphic/Aphriu#3737** (287711497118023692) - Resources Researcher / Documentation Organizer \
 **Rydix#1726** (755792681313108018) - *I had this idea and did all of the above* 
 
