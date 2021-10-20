@@ -283,7 +283,7 @@ __Credit:__ bawwub#0001 (354309005037797376)
 
 
 
-# __**Bots: Information & Lists:**__
+# __**Bots: Information & Lists**__
 
 ## **Discord Bots**
 > __Description:__ A list of publicly available Discord bots. \
