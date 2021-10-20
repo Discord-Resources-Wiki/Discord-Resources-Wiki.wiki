@@ -178,13 +178,12 @@ __Credit:__ Discord API team (owned by Danny#0007 | 80088516616269824)
 ## **Discord Linux**
 > __Description:__ A server dedicated to information and assistance with the Linux version of Discord. \
 __Link:__ [Discord Linux](https://discord.gg/discord-linux) \
-_Credit:__ Discord Linux team (owned by Syretia#4268 | 86201442112671744)
+__Credit:__ Discord Linux team (owned by Syretia#4268 | 86201442112671744)
 
 ## **Discord Bots**
 > __Description:__ The Discord server for the largest bots list on discord. \
 __Link:__ [Discord Bots](https://discord.gg/dbots) \
 __Credit:__ Discord Bots’ server team (owned by meew0#9811 | 66237334693085184)
-
 
 ## **Discord Networking**
 > __Description:__ A place where anyone that helps support the operation of a Discord server can get to know each other, exchange advice, and create lasting partnerships. \
@@ -195,7 +194,6 @@ __Credit:__ Discord Networking team (owned by NaviKing#3820 | 200987752794292224
 > __Description:__ Providing early detection of new phishing attacks before they can be used to harm users. \
 __Link:__ [Discord Fish](https://discord.gg/U596sjVwGy) (access request required) \
 __Credit:__ The Fish Project team (owned by cactus#0523 | 459235187469975572)
-
 
 ## **Displace** 
 > __Description:__ The biggest Discord meta community. Get all your Discord news, help, and resources for your community. \
@@ -216,4 +214,66 @@ __Credit:__ Discord Hotline team (owned by CryptikLemur#0001 | 10843286814903500
 > __Description:__ A community to bring developers and proficients together to share ideas and talk (discord) meta. \
 __Link:__ (only by referral) \
 __Credit:__ Dev Hub team (owned by Merlin#1337 | 386861188891279362)
+
+
+# __**Unofficial Resources:**__
+
+## **List of dis.gd URLs**
+> __Description:__ A list of all the shortened Discord links. \
+__Link:__ [List Of Dis.gd URLs](https://herogamers.dev/dis.gd/) \
+__Credit:__ HeroGamers#0900 (179655253392621569)
+
+## **Discord Wiki** (fandom)
+> __Description:__ The unofficial discord wiki, done in typical wiki style. \
+__Link:__ [Discord Wiki](https://discord.fandom.com/wiki/Discord) 
+
+## **Discohook** 
+> __Description:__ Allows you to preview embeds and send them via webhooks. \
+__Link:__ [Discohook](https://discohook.org/)
+
+## **Nadeko Embed Builder**
+> __Description:__ Another useful tool for generating discord embeds, this tool exports in JSON format. \
+__Link:__ [Nadeko Embed Builder](https://embedbuilder.nadekobot.me/ )
+
+
+## **List of Stickers**
+> __Description:__ A list of all stickers you gain access to as a Nitro subscriber, also includes previews and descriptions of stickers. \
+__Link:__ [List Of Stickers](https://stickers.advaith.io/) \
+__Credit:__ advaith#9121 (190916650143318016)
+
+## **List of Libraries**
+> __Description:__ List of all Discord API libraries. \
+__Link:__ [List Of Libraries](https://libs.advaith.io/) \
+__Credit:__ advaith#9121 (190916650143318016)
+
+## **Discord Protocol Links**
+> __Description:__ List of all discord protocol links. \
+*Note: Discord protocol links can be used in buttons! Check out [this discussion](https://github.com/discord/discord-api-docs/discussions/3347#discussioncomment-1405699) for more info. Protocol links don't work on android, not sure about iOS. (only <tel://number> works on iOS)* \
+__Link:__ [Discord Protocol Links](https://gist.github.com/ghostrider-05/8f1a0bfc27c7c4509b4ea4e8ce718af0) \
+__Credit:__ [Ghostrider-05](https://gist.github.com/ghostrider-05)
+
+## **Discord Build Logger**
+> __Description:__ Site that logs all discord builds. \
+__Link:__ [Discord Build Logger](https://discord.sale/)  
+__Credit:__ Megumin#3530 (545581357812678656)
+
+## **Discord Assets**
+> __Description:__ All of Discord’s assets. \
+__Link:__ [Discord Assets](https://www.figma.com/community/file/992144378612759941/Discord-Resources) \
+__Credit:__ bawwub#0001 (354309005037797376)
+
+## **(more) Discord Assets**
+> __Description:__ A git repo full with all of Discord’s assets. \
+__Link:__ [Discord Assets](https://github.com/Commandtechno/discasset-datamine/tree/master/svg) \
+__Credit:__ Commandtechno#0841 (296776625432035328)
+
+## **Discord UI Mockup**
+> __Description:__ Exact copy of the discord client (might be outdated). \
+__Link:__ [Discord UI Mockup](https://www.figma.com/community/file/994323951589690341/Discord-Desktop-UI) \
+__Credit:__ bawwub#0001 (354309005037797376)
+
+
+
+
+
 
