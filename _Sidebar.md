@@ -3,8 +3,8 @@
 ## [About](https://github.com/rydixulous/Discord-Resources-n-More/wiki/About)
 
 ## [Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources)
-### [The Basics!](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-servers)
-### [Official Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki)
+### [The Basics!](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#the-basics)
+### [Official Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-servers)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
