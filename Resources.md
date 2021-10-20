@@ -22,7 +22,8 @@ __Link:__ [Discord Subreddit](https://www.reddit.com/r/discordapp/)
 > __Description:__ All official downloadable Discord clients. (Download Discord!) \
 __Link:__ [Discord Clients](https://discordapp.com/download)
 
-# __**Official Servers:**__
+
+# __**Official Servers**__
 
 ## **Discord Testers** 
 > __Description:__ The official place to report Discord Bugs! Help find bugs, chat with others and be a part of the testers community! \
