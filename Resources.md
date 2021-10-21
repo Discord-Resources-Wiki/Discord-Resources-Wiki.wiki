@@ -365,7 +365,7 @@ __Credit:__ Polar#6880 (619284841187246090)
 
 ### **Red Bot**
 > __Description:__ Red is a fully modular bot – meaning all features and commands can be enabled/disabled to your liking, making it completely customizable. This is a self-hosted bot – meaning you will need to host and maintain your own instance. You can turn Red into an admin bot, music bot, trivia bot, and more! \
-__Link:__ [Red Bot](https://github.com/Cog-Creators/Red-DiscordBot) \
+__Link:__ [Red Bot](https://github.com/Cog-Creators/Red-DiscordBot) 
 
 
 ### **Crosslink**
@@ -446,6 +446,313 @@ __Credit:__ Teekeks#0001 (173815235243802624)
 > __Description:__ When a song link is posted in chat, Tunes Ninja will send an embed with the song in all popular music platforms. \
 __Link:__ [Tunes Ninja Website](https://tunes.ninja/) \
 __Credit:__ jack_#0456 (657057112593268756)
+
+
+
+# __**Useful Utilities:**__
+
+### __**Appearance:**__
+
+## **Discord Simple Avatar Maker**
+> __Description:__ A site to make simple discord avatars. \
+__Link:__ [Discord Simple Avatar Maker](https://discord-avatar-maker.app/)
+
+## **Dragory's Avatar Preview**
+> __Description:__ This is an avatar preview tool used to optimise your avatar between both light and dark themes. \
+__Link:__ [Dragory’s Avatar Preview](https://dragory.net/avatar-preview/) \
+__Credit:__  Dragory#0001 (106391128718245888)
+
+## **Webence**
+> __Description:__ A tool that allows you to embed your Discord profile in an iframe. \
+__Link:__ [Webence](https://panleyent.com/webence/) \
+__Credit:__  Panley#8008 (249287049482338305)
+
+## **Dragory's Role Colour Preview**
+> __Description:__ This is a role colour preview tool used to optimise your role colours between both light and dark themes. \
+__Link:__ [Dragory’s Role Colour Preview](https://dragory.github.io/role-preview-for-discord/) \
+__Credit:__  Dragory#0001 (106391128718245888)
+
+## **Folder Gradient Creator**
+> __Description:__ An easy server folder gradient creator to help stylise your server folders. \
+__Link:__ [Folder Gradient Creator](https://disgradient.vanished.rocks/) \
+__Credit:__ Vanished#9049 (267025484028706816)
+
+## **Discord Data Package Explorer**
+> __Description:__ Explore your discord data easily. \
+__Link:__ [Discord Data Package Explorer](https://github.com/Androz2091/discord-data-package-explorer) \
+__Credit:__ [Androz2091](https://github.com/Androz2091)
+
+## **Discord Emoji Downloader**
+> __Description:__ This little tool will allow you to download a ZIP archive with all emojis from a Discord server. \
+__Link:__ [Discord Emoji Downloader](https://github.com/ThaTiemsz/Discord-Emoji-Downloader) \
+__Credit:__ Tiemen#0001 (152164749868662784)
+
+## **Discord Server Card Generator**
+> __Description:__ Generate a server card you can copy for your email signatures. \
+__Link:__ [Discord Server Card Generator](https://geisterfurz007.github.io/discord-server-card-generator/) 
+
+## **Rauf's Embeds Generator**
+> __Description:__ Generate embeds using this site. \
+__Link:__ [Rauf's Embeds Generator](https://embed.rauf.wtf/) \
+__Credit:__ Rauf#3543 (172557961133162496)
+
+## **Webhooks Creator** 
+> __Description:__ A site to create webhooks with. \
+__Link:__ [Webhooks Creator](https://webhook.site/)
+
+## **Docker**
+> __Description:__ Simplifies development processes. \
+__Link:__ [Docker](https://www.docker.com/)
+
+## **Choose A License**
+> __Description:__ Choose a license for your open source project. \
+__Link:__ [Choose A License](https://choosealicense.com/)
+
+## **ShareX**
+> __Description:__ Best sharing app.  
+__Link:__ [ShareX](https://getsharex.com/) \
+__Credit:__ Jaex#0001 (95576568025329664)  
+
+## **Invited** 
+> __Description:__ Watch movies, Youtube or even listen to music together through a shared virtual browser. \
+__Link:__ [Invited](https://invited.tv/)
+
+## **Regex Crossword**
+> __Description:__ Learn regex through puzzles and challenges. \
+__Link:__ [Regex Crossword](https://regexcrossword.com/)
+
+## **RegExp Generator**
+> __Description:__ Unicode range RegExp generator. \
+__Link:__ [RegExp Generator](https://apps.timwhitlock.info/js/regex#)
+
+## **Regex101**
+> __Description:__ Build, test, and debug regex. \
+__Link:__ [Regex101](https://regex101.com/)
+
+## **URL Expander**
+> __Description:__ Expand short URLs. \
+__Link:__ [URL Expander](https://urlex.org/)
+
+## **CitizenLab**
+> __Description:__ Contained are URL testing lists intended to help in testing URL censorship, divided by country codes. \
+__Link:__ [CitizenLab](https://github.com/citizenlab/test-lists) 
+
+## **HTTPS Statuses**
+> __Description:__ A list of HTTPS status codes. \
+__Link:__ [HTTPS Statuses](https://httpstatuses.com/)
+
+## **Statista**
+> __Description:__ Statistics and business data platform for over 170 industries. \
+__Link:__ [Statista](https://statista.com)
+
+## **Status Page**
+> __Description:__ Communicate real-time status to your members. \
+__Link:__ [Status Page](https://statuspage.io)
+
+## **DeepResearch**
+> __Description:__ Discord status that provides visualisations, analytics, and tools for chat-based communities. \
+__Link:__ [DeepResearch](https://www.altr.fyi/)
+
+## **Status**
+> __Description:__ A server that has a collection of announcement channels you can follow for many status pages (including Discord, Cloudflare, GitHub, Hypixel & more) so you can be one of the first to know when one of your favourite service(s) have issues. \
+__Link(s):__ 
+[Server Invite](https://inv.wtf/statuspages) \
+__Credit:__ Geek#8405 (287698408855044097)
+
+
+## **Blank Characters:**
+> __Description:__ A list of blank Unicode characters. \
+__Link:__ [Blank Charcaters](https://character.construction/blanks)
+
+## **Internet Slangs**
+> __Description:__ A list of slang used across the internet. \
+__Link:__ https://www.ruf.rice.edu/~kemmer/Words04/usage/slang_internet.html
+
+## **Tone Indicators Website**
+> __Description:__ Find and understand text tone indicators. \
+__Link:__ https://toneindicators.carrd.co/
+
+## **Discord Tools:**
+> __Description:__ A collection of Discord tools for power users to analyse your guilds, get information on snowflakes, or even see the current status of Discord. Get the # of guilds your account is in, see how many servers you own, moderate, are partnered, and show lists of all servers in the categories above as well as a list of all servers. \
+__Link:__ [Discord Tools](https://discordtools.io/) \
+__Credit:__ Coding#0001 (276544649148235776)
+
+## **Discord Invite Info:**
+> __Description:__ Shows info about a guild using an invitation. \
+__Link:__ [Discord Invite Info](https://discordinvite.info/)
+
+## **Delite's Discord Info List**
+> __Description:__ A giant list of various Discord things, ranging from the domains currently used by Discord, to the fun facts Discord has in-client, to lists of known partner & verified server invites. \
+__Link:__ [Delite’s Discord Info List](https://github.com/Delitefully/DiscordLists) \
+__Credit:__ Delite#0001 (142242854167642122)
+
+## **Alternatives to MEE6**
+> __Description:__ A list of Discord bots that can be used in place of MEE6. \
+__Link:__ [Alternatives To MEE6](https://www.alternativestomee6.com/)
+
+## **Mozzy's Log Sorter** 
+> __Description:__ An easy log parser that supports multiple different bot logs that allows you to grab user IDs from big sections of logs. \
+__Link:__ [Mozzy’s Log Sorter](https://leonlarsson.com/projects/logsorter/) \
+__Credit:__ Mozzy#9999 (99182302885588992) 
+
+## **Zeppelin in Docker**
+> __Description:__ Easy setup to self-host the moderation bot Zeppelin in docker. \
+__Link:__ [Zeppelin In Docker](https://github.com/Benricheson101/ZeppelinBot#running-the-bot-with-docker) \
+__Credit:__ Ben!#0002 (255834596766253057)
+
+## **All Discord permissions**
+> __Description:__ A list of all the permissions available for users. \
+__Link:__ [All Discord Permissions](https://discordapi.com/permissions)
+
+## **Presence Maker**
+> __Description:__ Create Discord rich presence with this tool. \
+__Link:__ [Presence Maker](https://github.com/ThatOneCalculator/DiscordRPCMaker)
+
+## **Experiments Rollouts**
+> __Description:__ Shows the current discord experiments and their rollout percentage. \
+__Link:__ [Experiments Rollouts](https://rollouts.advaith.io/) \
+__Credit:__ advaith#9121 (190916650143318016)
+
+## **Library Rest & WS Coverage Comparisons**
+> __Description:__ A giant feature comparison for what various discord API libraries do both over REST and WS. \
+(also check [Discord API unofficial](https://discordapi.com/unofficial/) for docs and libraries) \
+__Link:__ [Website](https://discordapi.com/unofficial/comparison.html) 
+
+## **Discord Testers Bug Tool (official)**
+> __Description:__ The official tool for generating text for DBug's !submit command. The form guides you step by step through every input to automatically generate a command for you at the end. \
+__Link:__ [Testers Bug Tool](https://dis.gd/bug-tool)
+
+## **Discord Bug Report Command Generator**
+> __Description:__ A quick and easy tool for everything bug reporting. Contains report generation, can/can't reproduce, editing reports, attach and detachment, and approving, denying, and revoking bug reports. \
+__Link:__ [Bug Report Command Generator](https://brightskyz.github.io/dbug/index.html) \
+__Credit:__  BrightSkyz#2627 (209769851651227648)
+
+## **Sylveon's Ban Appeal Website (self-host)**
+> __Description:__ Sample ban appeals page with OAuth2 integration. \
+__Link:__ [Sylveon’s Ban Appeal Website](https://github.com/sylveon/discord-ban-appeals) \
+__Credit:__  Sylveon#1337 (207123748120166400)
+
+## **Powercord**
+> __Description:__ Powercord is a lightweight client mod focused on simplicity and performance. \
+__Link:__ [Powecord](https://powercord.dev/)
+
+## **Random Sites:**
+> __Description:__ Generates a small list of random website URLs. \
+__Link:__ [Random Sites](https://www.randomlists.com/websites)
+
+
+## __**Phishing Related:**__
+[discord nitro information (not a scam)](https://dicsord.gq/)
+
+### **URL Scanner**
+> __Description:__ Scans URLs and gives details about them. \
+__Link:__ [URL Scan](https://urlscan.io/)
+
+### **Virus Total:**
+> __Description:__ Virus Total analyses suspicious files and URLs to detect types of malware.
+__Link:__ [Virus Total](https://www.virustotal.com/gui/home/upload)
+
+### **Gits of Scam Links**
+> __Description:__ GitHub repo’s full with scam links. \
+__Link(s):__  
+[Block List Project](https://blocklistproject.github.io/Lists/) \
+[malvertising](https://github.com/D09r/malvertising/blob/master/scam-domains.csv) \
+[ZeroTwo Bot List](https://github.com/ZeroTwo-Bot/anti-fish-lists/blob/main/blocklist.txt) \
+[Jagrosh's List](https://github.com/jagrosh/Vortex/tree/master/lists) \
+[Pihole Blocklist](https://github.com/mhhakim/pihole-blocklist/) \
+[Elkbr's List](https://github.com/elbkr/bad-websites) 
+
+### **Database full of malicious links**
+> __Description:__ Self explanatory. 🔢 \
+__Link:__ [Malicious Links Database](https://urlhaus.abuse.ch/browse/)
+
+
+### Phishing APIs 
+> __Description:__ These are APIs and tools to handle phishing attempts. \
+__Link(s):__ 
+[Got Phish](http://gotphish.com/) \
+[phish.surf](http://api.phish.surf/gimme-domains) \
+[Phish Report](https://phish.report/) \
+[Phish Sinking Yachts](https://phish.sinking.yachts/docs) \
+[Anti - Fish API](https://anti-fish.bitflow.dev/) (credit: ByteAlex#2706 - 218508002255306752) \
+[Spoopy Detector](https://spoopy.oceanlord.me/) (credit: Oceanlord#0001-  240973228632178689) \
+[Phish Tank](https://phishtank.org/) \
+[Blacklisted Domains](https://api.hyperphish.com/gimme-domains) \
+
+### **Phisherman:** 
+> __Description:__ \
+Phisherman is a centralised database of phishing and scam links. It is designed for use with Discord bots, allowing them to utilise the Phisherman API to cross-check URLs against the phisherman database. \
+__Link(s):__ \
+[Phisherman Website](https://phisherman.gg/) \
+[PhishermanDocs](https://docs.phisherman.gg/)
+
+
+## __**Converters**__
+Time Converters 
+###**HammerTime:**
+> __Description:__ Pick a date, copy the desired timestamp from the Chat syntax column, then paste it anywhere in a chat message. \
+The result will be a dynamic timestamp that displays differently for everyone based on their own timezone. \
+__Link:__ [HammerTime](https://hammertime.djdavid98.art/) \
+__Credit:__ [DJDavid98](https://github.com/DJDavid98) \
+
+### **Snowstamp (Snowflake to Timestamp Converter)** 
+> __Description:__ Converts a user’s snowflake into the timestamp the account was created. \
+__Link:__ [Snowstamp](https://pixelatomy.com/snow-stamp/) \
+__Credit:__ vegeta897#7777 (86913608335773696) \
+
+### **DateTimeCord:** 
+> __Description:__ A useful website to generate date and time formatting Markdown for discord. Supports all the formatting options that discord does, as well as shows a preview of how it would look in discord. \
+__Link:__ [DateTimeCord](https://datetimecord.rauf.wtf/) 
+
+### **Alfred time converters plugins**
+> __Description:__ Alfred plugins to convert time to timestamps and vice versa. \
+__Link(s):__ \
+[Alfred-Whencord](https://github.com/HilbertGilbertson/alfred-whencord) \
+[Alfred-Snowcord](https://github.com/HilbertGilbertson/alfred-snowcord) \
+__Credit:__ HilbertGilbertson#1234 (213023662066892800)
+
+### **Epoch Converter (Epoch & Unix timestamp conversion tools):**
+> __Description:__ Converts a time given into a Unix timestamp. \
+__Link:__ [Epoch Converter](https://www.epochconverter.com/) 
+
+### **Unix Timestamps Decoder:**
+> __Description:__ Decodes a Unix timestamp into a standard MM/DD/YYYY format. \
+__Link:__ [Unix Timestamp Decoder](https://www.unixtimestamp.com/)
+
+- File Converters 
+
+### **Text Formatting Tools:**
+> __Description:__ A website for converting various text formats. \
+__Link:__ [Text Formatting Tools](http://www.unit-conversion.info/texttools/)
+
+### **Discord Txt:**
+> __Description:__ Used to view .txt files that have been uploaded to Discord. \
+__Link:__ [Discord Txt](https://txt.discord.website/)
+
+### **File Converter:**
+> __Description:__ Convert file types to others. \
+__Link:__ [File Converter](https://github.com/Tichau/FileConverter) \
+__Credit:__ [Tichau](https://github.com/Tichau)
+
+### **SVG Viewer**
+> __Description:__ View SVG files. \
+__Link:__ [SVG Viewer](https://www.svgviewer.dev/)
+
+### **Lottie Image Resizer:**
+> __Description:__ Lottie image resize so you can get your Lottie files ≤320px. \
+__Link:__ [Lottie Image Resizer](https://lottieresizer.tech/)
+
+###**.gif to .apng:**
+> __Description:__ Converts .gif files to .apng files. \
+__Link:__ [.gif To .apng](https://www.freeconvert.com/convert/gif-to-apng)
+
+### **Video Compressor:**
+> __Description:__ A video compressor designed to compress your videos to the perfect size for Discord upload. It comes with three options which are 8MB, 50MB, and 100MB, which fit various upload restrictions. \
+__Link:__ [Video Compressor](https://8mb.video/)
+
+
+
+
 
 
 
