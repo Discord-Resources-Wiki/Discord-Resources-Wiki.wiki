@@ -677,7 +677,7 @@ __Link(s):__
 [Anti - Fish API](https://anti-fish.bitflow.dev/) (credit: ByteAlex#2706 - 218508002255306752) \
 [Spoopy Detector](https://spoopy.oceanlord.me/) (credit: Oceanlord#0001-  240973228632178689) \
 [Phish Tank](https://phishtank.org/) \
-[Blacklisted Domains](https://api.hyperphish.com/gimme-domains) \
+[Blacklisted Domains](https://api.hyperphish.com/gimme-domains) 
 
 ### **Phisherman:** 
 > __Description:__ \
@@ -742,7 +742,7 @@ __Link:__ [SVG Viewer](https://www.svgviewer.dev/)
 > __Description:__ Lottie image resize so you can get your Lottie files ≤320px. \
 __Link:__ [Lottie Image Resizer](https://lottieresizer.tech/)
 
-###**.gif to .apng:**
+### **.gif to .apng:**
 > __Description:__ Converts .gif files to .apng files. \
 __Link:__ [.gif To .apng](https://www.freeconvert.com/convert/gif-to-apng)
 
