@@ -14,6 +14,11 @@
 ### [Unofficial Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-resources)
 ### [Bots: Information & Lists](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#bots-information--lists)
 ### [Best Discord Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#best-discord-bots)
+[Moderation](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation-1)
+[ModMail](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#modmail)
+[Utility Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#modmail)
+### [Useful Utilities](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#useful-utilities)
+
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
