@@ -449,9 +449,9 @@ __Credit:__ jack_#0456 (657057112593268756)
 
 
 
-# __**Useful Utilities:**__
+# __**Useful Utilities**__
 
-### __**Appearance:**__
+### __**Appearance**__
 
 ## **Discord Simple Avatar Maker**
 > __Description:__ A site to make simple discord avatars. \
