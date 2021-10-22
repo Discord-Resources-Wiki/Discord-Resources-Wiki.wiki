@@ -11,7 +11,7 @@ You can see all the different topics we covered in this project below, as well a
 **Fun reading!**
 
 ## Disclaimer 
-We don’t own anything in this GitHub. All credits to creators are listed at the “credits” section of each link. \
+We don’t own anything in this GitHub repo. All credits to creators are listed at the “credits” section of each link. \
 If we didn't find the owner in neither Discord nor GitHub, there will be no credits. **Please send a message to Rydix#1726 if you deserve credit.** \
 Official links are credited to discord. \
 We are not affiliated with Discord in any way.
