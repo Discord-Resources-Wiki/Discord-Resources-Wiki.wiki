@@ -232,6 +232,11 @@ __Credit:__ Dev Hub team (owned by Merlin#1337 | 386861188891279362)
 __Link:__ [List Of Dis.gd URLs](https://herogamers.dev/dis.gd/) \
 __Credit:__ HeroGamers#0900 (179655253392621569)
 
+## **Discord Lists**
+> __Description:__ A git full with Discord lists such as domains and features and fun facts. \
+__Link:__ [Discord Lists](https://github.com/Catdontpat/DiscordLists) \
+__Credit:__ [Catdontpat](https://github.com/Catdontpat)
+
 ## **Discord Wiki** (fandom)
 > __Description:__ The unofficial discord wiki, done in typical wiki style. \
 __Link:__ [Discord Wiki](https://discord.fandom.com/wiki/Discord) 
@@ -451,8 +456,6 @@ __Credit:__ jack_#0456 (657057112593268756)
 
 # __**Useful Utilities**__
 
-### __**Appearance**__
-
 ## **Discord Simple Avatar Maker**
 > __Description:__ A site to make simple discord avatars. \
 __Link:__ [Discord Simple Avatar Maker](https://discord-avatar-maker.app/)
@@ -559,6 +562,9 @@ __Link(s):__
 [Server Invite](https://inv.wtf/statuspages) \
 __Credit:__ Geek#8405 (287698408855044097)
 
+## **Empty Characters**
+> __Description:__ List and methods to unicode empty characters. \
+__Link:__ [Empty Characters](https://emptycharacter.com)
 
 ## **Blank Characters:**
 > __Description:__ A list of blank Unicode characters. \
@@ -566,11 +572,11 @@ __Link:__ [Blank Charcaters](https://character.construction/blanks)
 
 ## **Internet Slangs**
 > __Description:__ A list of slang used across the internet. \
-__Link:__ https://www.ruf.rice.edu/~kemmer/Words04/usage/slang_internet.html
+__Link:__ [Internet Slang](https://www.ruf.rice.edu/~kemmer/Words04/usage/slang_internet.html)
 
 ## **Tone Indicators Website**
 > __Description:__ Find and understand text tone indicators. \
-__Link:__ https://toneindicators.carrd.co/
+__Link:__ [Tone Indicators](https://toneindicators.carrd.co/)
 
 ## **Discord Tools:**
 > __Description:__ A collection of Discord tools for power users to analyse your guilds, get information on snowflakes, or even see the current status of Discord. Get the # of guilds your account is in, see how many servers you own, moderate, are partnered, and show lists of all servers in the categories above as well as a list of all servers. \
@@ -639,6 +645,59 @@ __Link:__ [Powecord](https://powercord.dev/)
 ## **Random Sites:**
 > __Description:__ Generates a small list of random website URLs. \
 __Link:__ [Random Sites](https://www.randomlists.com/websites)
+
+
+## **Branding Style Guides:**
+> __Description:__ A collection of different company branding, including Discords. \
+__Link:__ [Website](https://brandingstyleguides.com/)
+
+
+## **Rauf's Guild Count:**
+> __Description:__ Counts the number of guilds you’re in. \
+__Link:__ [Rauf's Guild Count](https://rauf.wtf/guildcount) \
+__Credit:__ Rauf#3543 (172557961133162496)
+
+## **Waifu2x:**
+> __Description:__ Single-Image Super-Resolution for Anime-Style Art using Deep Convolutional Neural Networks. \
+__Link:__ [waifu2x](http://waifu2x.udp.jp/)
+
+## **GitHub’s Guides and Documentation:**
+> __Description:__ Self explanatory. \
+__Link(s):__ 
+[Docs](https://docs.github.com/en) \
+[Guides](https://guides.github.com/)
+
+## **Heroicons:**
+> __Description:__ Beautiful hand-crafted SVG icons. \
+__Link:__ [Heroicons](https://heroicons.com/)
+
+## **Simple Icons:**
+> __Description:__ A list of simple icons, including brand icons. \
+__Link:__ [Simpleicons](https://simpleicons.org/)
+
+## **Icons — Google Fonts:**
+> __Description:__ A list of Google icons. \
+__Link:__ [Icons](https://fonts.google.com/icons)
+
+## **Find a Guild:**
+> __Description:__ Find a guild using it’s ID, through replacing ‘GUILD_ID’ (provided it has widgets on). \
+__Link:__ [Find a Guild](https://canary.discord.com/api/guilds/GUILD_ID/widget.json)
+
+## **Find Guild Features**
+> __Description:__ check the features of a guild via an instant invite code. \
+__Link:__ [Find Guild Features](https://discord.com/api/invite/[invitecode])
+
+## **Carrd:**
+> __Description:__ Build one-page websites. \
+__Link:__ [Carrd](https://carrd.co/)
+
+## **C.O.A.C.H:**
+> __Description:__ Tidying up your online security, step by step. \
+__Link:__ [C.O.A.C.H](http://www.crashoverridenetwork.com/coach.html)
+
+## **Bitwarden:**
+> __Description:__ Open source password manager. \
+__Link:__ [Bitwarden](https://bitwarden.com/)
 
 
 ## __**Phishing Related:**__
@@ -746,12 +805,48 @@ __Link:__ [Lottie Image Resizer](https://lottieresizer.tech/)
 > __Description:__ Converts .gif files to .apng files. \
 __Link:__ [.gif To .apng](https://www.freeconvert.com/convert/gif-to-apng)
 
+## **Removebg**
+> __Description:__ Remove any background from an image. \
+__Link: [Removebg](https://www.remove.bg/upload)
+
 ### **Video Compressor:**
 > __Description:__ A video compressor designed to compress your videos to the perfect size for Discord upload. It comes with three options which are 8MB, 50MB, and 100MB, which fit various upload restrictions. \
 __Link:__ [Video Compressor](https://8mb.video/)
 
 
 
+# __**Fun Links:**__ 
+
+https://tryitands.ee/ | Try and see video \
+https://shutplea.se/ | Shut bird \
+https://welcome-to-our.club/ | Welcome to club \
+https://i-dont-ca.re/ | About docs \
+https://just-read.it/ | Read the error smh \
+https://when.lol/ | When did I ask \
+https://www.nordtheme.com/ | Good theme for websites \
+https://getsharex.com/premium | Sharex premium \
+https://lightmode.glitch.me/ | Why lightmode is good/accessibility needed \
+https://nohello.com/ | Don't just say hello \
+https://dtesters.glitch.me/pin | Check the pins smh \
+https://dead-ch.at/ | No dead chat \
+https://dontasktoask.com/ | Self explanatory \
+https://dtesters.glitch.me/dev | No dev client \ 
+https://annoying.name/ | Self explanatory \
+https://ian-key.xyz/ | Which Ian was it??? \
+https://goldensun.club/ | Rickroll Cool forums \
+https://willianevergetdevbadge.xyz/ | TLDR: NO :( \
+https://tennineeightsevensixfivefourthreetwo.one/ | Counts down rickroll \
+https://purpzie.monster/ | purpzie monster \
+https://letterh.xyz/ | the letter h \
+https://is-discord-dead.xyz/ | is discord dead \
+https://chir.ag/projects/tip-of-my-tongue/ | tip my tongue \
+https://wungus.guru/ | no wungus \
+https://wungus.space/ | yes wungus \
+https://bigrat.monster/ | big rat \
+https://oooooooooooooo.ooo/ | oooooooo \
+https://www.soundsjustlike.com/ | sounds just like \
+[a very long URL](https://cdn.discordapp.com/attachments/238376364967723008/522109766848217088/unknown.png?comment=According_to_all_known_laws_of_aviation_there_is_no_way_a_bee_should_be_able_to_fly_Its_wings_are_too_small_to_get_its_fat_little_body_off_the_ground_The_bee_of_course_flies_anyway_because_bees_dont_care_what_humans_think_is_impossible_Yellow_black_Yellow_black_Yellow_black_Yellow_black_Ooh_black_and_yellow_Lets_shake_it_up_a_little_Barry_Breakfast_is_ready_Ooming_Hang_on_a_second_Hello__Barry__Adam__Oan_you_believe_this_is_happening__I_cant_Ill_pick_you_up_Looking_sharp_Use_the_stairs_Your_father_paid_good_money_for_those_Sorry_Im_excited_Heres_the_graduate_Were_very_proud_of_you_son_A_perfect_report_card_all_Bs_Very_proud_Ma_I_got_a_thing_going_here__You_got_lint_on_your_fuzz__Ow_Thats_me__Wave_to_us_Well_be_in_row_118000__Bye_Barry_I_told_you_stop_flying_in_the_house__Hey_Adam__Hey_Barry__Is_that_fuzz_gel__A_little_Special_day_graduation_Never_thought_Id_make_it_Three_days_grade_school_three_days_high_school_Those_were_awkward_Three_days_college_Im_glad_I_took_a_day_and_hitchhiked_around_the_hive_You_did_come_back_different__Hi_Barry__Artie_growing_a_mustache_Looks_good__Hear_about_Frankie__Yeah__You_going_to_the_funeral__No_Im_not_going_Everybody_knows_sting_someone_you_die_Dont_waste_it_on_a_squirrel_Such_a_hothead_I_guess_he_could_have_just_gotten_out_of_the_way_I_love_this_incorporating_an_amusement_park_into_our_day_Thats_why_we_dont_need_vacations_Boy_quite_a_bit_of_pomp_under_the_circumstances__Well_Adam_today_we_are_men__We_are__Beemen__Amen_Hallelujah_Students_faculty_distinguished_bees_please_welcome_Dean_Buzzwell_Welcome_New_Hive_Oity_graduating_class_of_9:15_That_concludes_our_ceremonies_And_begins_your_career_at_Honex) | you like URL’s? \
+https://discord.gg/wungus | church of wungus
 
 
 
