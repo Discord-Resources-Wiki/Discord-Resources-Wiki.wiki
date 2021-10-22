@@ -747,17 +747,17 @@ __Link(s):__ \
 
 
 ## __**Converters**__
-Time Converters 
+Time Converters \
 ###**HammerTime:**
 > __Description:__ Pick a date, copy the desired timestamp from the Chat syntax column, then paste it anywhere in a chat message. \
 The result will be a dynamic timestamp that displays differently for everyone based on their own timezone. \
 __Link:__ [HammerTime](https://hammertime.djdavid98.art/) \
-__Credit:__ [DJDavid98](https://github.com/DJDavid98) \
+__Credit:__ [DJDavid98](https://github.com/DJDavid98) 
 
 ### **Snowstamp (Snowflake to Timestamp Converter)** 
 > __Description:__ Converts a user’s snowflake into the timestamp the account was created. \
 __Link:__ [Snowstamp](https://pixelatomy.com/snow-stamp/) \
-__Credit:__ vegeta897#7777 (86913608335773696) \
+__Credit:__ vegeta897#7777 (86913608335773696) 
 
 ### **DateTimeCord:** 
 > __Description:__ A useful website to generate date and time formatting Markdown for discord. Supports all the formatting options that discord does, as well as shows a preview of how it would look in discord. \
