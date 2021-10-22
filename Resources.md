@@ -807,7 +807,7 @@ __Link:__ [.gif To .apng](https://www.freeconvert.com/convert/gif-to-apng)
 
 ## **Removebg**
 > __Description:__ Remove any background from an image. \
-__Link: [Removebg](https://www.remove.bg/upload)
+__Link:__ [Removebg](https://www.remove.bg/upload)
 
 ### **Video Compressor:**
 > __Description:__ A video compressor designed to compress your videos to the perfect size for Discord upload. It comes with three options which are 8MB, 50MB, and 100MB, which fit various upload restrictions. \
