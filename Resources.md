@@ -647,39 +647,39 @@ __Link:__ [Powecord](https://powercord.dev/)
 __Link:__ [Random Sites](https://www.randomlists.com/websites)
 
 
-## **Branding Style Guides:**
+## **Branding Style Guides**
 > __Description:__ A collection of different company branding, including Discords. \
 __Link:__ [Website](https://brandingstyleguides.com/)
 
 
-## **Rauf's Guild Count:**
+## **Rauf's Guild Count**
 > __Description:__ Counts the number of guilds you’re in. \
 __Link:__ [Rauf's Guild Count](https://rauf.wtf/guildcount) \
 __Credit:__ Rauf#3543 (172557961133162496)
 
-## **Waifu2x:**
+## **Waifu2x**
 > __Description:__ Single-Image Super-Resolution for Anime-Style Art using Deep Convolutional Neural Networks. \
 __Link:__ [waifu2x](http://waifu2x.udp.jp/)
 
-## **GitHub’s Guides and Documentation:**
+## **GitHub’s Guides and Documentation**
 > __Description:__ Self explanatory. \
 __Link(s):__ 
 [Docs](https://docs.github.com/en) \
 [Guides](https://guides.github.com/)
 
-## **Heroicons:**
+## **Heroicons**
 > __Description:__ Beautiful hand-crafted SVG icons. \
 __Link:__ [Heroicons](https://heroicons.com/)
 
-## **Simple Icons:**
+## **Simple Icons**
 > __Description:__ A list of simple icons, including brand icons. \
 __Link:__ [Simpleicons](https://simpleicons.org/)
 
-## **Icons — Google Fonts:**
+## **Icons — Google Fonts**
 > __Description:__ A list of Google icons. \
 __Link:__ [Icons](https://fonts.google.com/icons)
 
-## **Find a Guild:**
+## **Find a Guild**
 > __Description:__ Find a guild using it’s ID, through replacing ‘GUILD_ID’ (provided it has widgets on). \
 __Link:__ [Find a Guild](https://canary.discord.com/api/guilds/GUILD_ID/widget.json)
 
@@ -687,27 +687,27 @@ __Link:__ [Find a Guild](https://canary.discord.com/api/guilds/GUILD_ID/widget.j
 > __Description:__ check the features of a guild via an instant invite code. \
 __Link:__ [Find Guild Features](https://discord.com/api/invite/[invitecode])
 
-## **Carrd:**
+## **Carrd**
 > __Description:__ Build one-page websites. \
 __Link:__ [Carrd](https://carrd.co/)
 
-## **C.O.A.C.H:**
+## **C.O.A.C.H**
 > __Description:__ Tidying up your online security, step by step. \
 __Link:__ [C.O.A.C.H](http://www.crashoverridenetwork.com/coach.html)
 
-## **Bitwarden:**
+## **Bitwarden**
 > __Description:__ Open source password manager. \
 __Link:__ [Bitwarden](https://bitwarden.com/)
 
 
-## __**Phishing Related:**__
+## __**Phishing Related**__
 [discord nitro information (not a scam)](https://dicsord.gq/)
 
 ### **URL Scanner**
 > __Description:__ Scans URLs and gives details about them. \
 __Link:__ [URL Scan](https://urlscan.io/)
 
-### **Virus Total:**
+### **Virus Total**
 > __Description:__ Virus Total analyses suspicious files and URLs to detect types of malware.
 __Link:__ [Virus Total](https://www.virustotal.com/gui/home/upload)
 
@@ -738,7 +738,7 @@ __Link(s):__
 [Phish Tank](https://phishtank.org/) \
 [Blacklisted Domains](https://api.hyperphish.com/gimme-domains) 
 
-### **Phisherman:** 
+### **Phisherman** 
 > __Description:__ \
 Phisherman is a centralised database of phishing and scam links. It is designed for use with Discord bots, allowing them to utilise the Phisherman API to cross-check URLs against the phisherman database. \
 __Link(s):__ \
@@ -748,7 +748,7 @@ __Link(s):__ \
 
 ## __**Converters**__
 Time Converters \
-###**HammerTime:**
+### **HammerTime:**
 > __Description:__ Pick a date, copy the desired timestamp from the Chat syntax column, then paste it anywhere in a chat message. \
 The result will be a dynamic timestamp that displays differently for everyone based on their own timezone. \
 __Link:__ [HammerTime](https://hammertime.djdavid98.art/) \
