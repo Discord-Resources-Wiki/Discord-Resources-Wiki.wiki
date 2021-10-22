@@ -747,7 +747,7 @@ __Link(s):__ \
 
 
 ## __**Converters**__
-Time Converters \
+- Time Converters 
 ### **HammerTime:**
 > __Description:__ Pick a date, copy the desired timestamp from the Chat syntax column, then paste it anywhere in a chat message. \
 The result will be a dynamic timestamp that displays differently for everyone based on their own timezone. \
