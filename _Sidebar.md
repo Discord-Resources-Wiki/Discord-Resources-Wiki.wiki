@@ -21,7 +21,7 @@
 [Other](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#useful-utilities)
 [Phishing Related](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#phishing-related)
 [Converters](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#converters)
-
+### [Fun Links](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#fun-links)
 
 ## [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
 
