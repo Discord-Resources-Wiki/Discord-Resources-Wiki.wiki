@@ -305,7 +305,7 @@ __Link:__ [Largest Discord Bots](https://gist.github.com/advaith1/451dcbca2d7c35
 __Credit:__ advaith#9121 (190916650143318016)
 
 ## **Best Bot Practices**
-> __Description:__ Best practices to discord bots. \
+> __Description:__ Best practices for discord bots. \
 __Link:__ [Best Discord Bot Practices](https://github.com/meew0/discord-bot-best-practices) \
 __Credit:__ meew0#9811 (66237334693085184)
 
