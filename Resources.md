@@ -234,8 +234,8 @@ __Credit:__ HeroGamers#0900 (179655253392621569)
 
 ## **Discord Lists**
 > __Description:__ A git full with Discord lists such as domains and features and fun facts. \
-__Link:__ [Discord Lists](https://github.com/Catdontpat/DiscordLists) \
-__Credit:__ [Catdontpat](https://github.com/Catdontpat)
+__Link:__ [Discord Lists](https://github.com/Delitefully/DiscordLists) \
+__Credit:__ Delite#0001 (142242854167642122)
 
 ## **Discord Wiki** (fandom)
 > __Description:__ The unofficial discord wiki, done in typical wiki style. \
