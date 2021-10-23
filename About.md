@@ -12,11 +12,11 @@ You can see all the different topics we covered in this project below, as well a
 
 ## Disclaimer 
 We don’t own anything in this GitHub repo. All credits to creators are listed at the “credits” section of each link. \
-If we didn't find the owner in neither Discord nor GitHub, there will be no credits. **Please send a message to Rydix#1726 if you deserve credit.** \
+If we didn't find the owner in either Discord or GitHub, there will be no credits. **Please send a message to Rydix#1726 if you deserve credit.** \
 Official links are credited to discord. \
 We are not affiliated with Discord in any way.
 
 ## Personal Note
 While we don't own anything in this Wiki, we would really appreciate it you could credit us if you use this resources list anywhere! \
-we worked really hard on links research, organization & distribution, so any repost of this wiki to others means the world to us. \
-With you sharing this resources wiki, you are helping us and ton of others, so thank you! 
+We worked really hard on links research, organization & distribution, so any repost of this wiki to others means the world to us. \
+With you sharing this resources wiki, you are helping us and tons of others, so thank you! 
