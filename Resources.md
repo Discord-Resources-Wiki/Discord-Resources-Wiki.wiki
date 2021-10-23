@@ -329,7 +329,7 @@ __Credit(s):__  cycloptux#1543 (220081163660689408) | NaviKing#3820 (20098775279
 
 ### **Vortex**
 > __Description:__  
-Vortex is a bot designed to keep your server safe and your staff team organised. Its moderation and logging suite keep track of your members and keep your moderators accountable. Its auto-moderator capabilities also allow it to filter out certain types of behaviour without need for human intervention, lightening the load on the staff team. Finally, Vortex is designed to be fast and easy to use. \
+Vortex is a bot designed to keep your server safe and your staff team organized. Its moderation and logging suite keep track of your members and keep your moderators accountable. Its auto-moderator capabilities also allow it to filter out certain types of behaviour without the need for human intervention, lightening the load on the staff team. Finally, Vortex is designed to be fast and easy to use. \
 __Link:__ [Vortex](https://github.com/jagrosh/Vortex) \
 __Credit:__ Jagrosh#4824 (113156185389092864)
 
