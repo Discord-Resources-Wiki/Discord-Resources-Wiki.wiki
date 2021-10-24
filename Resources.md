@@ -487,7 +487,7 @@ __Credit:__ [Androz2091](https://github.com/Androz2091)
 
 ## **Discord Emoji Downloader**
 > __Description:__ This little tool will allow you to download a ZIP archive with all emojis from a Discord server. \
-__Link:__ [Discord Emoji Downloader](https://github.com/ThaTiemsz/Discord-Emoji-Downloader) \
+__Link:__ [Discord Emoji Downloader](https://thatiemsz.github.io/Discord-Emoji-Downloader/) \
 __Credit:__ Tiemen#0001 (152164749868662784)
 
 ## **Discord Server Card Generator**
