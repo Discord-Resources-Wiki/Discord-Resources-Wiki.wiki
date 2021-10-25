@@ -249,7 +249,6 @@ __Link:__ [Discohook](https://discohook.org/)
 > __Description:__ Another useful tool for generating discord embeds, this tool exports in JSON format. \
 __Link:__ [Nadeko Embed Builder](https://embedbuilder.nadekobot.me/ )
 
-
 ## **List of Stickers**
 > __Description:__ A list of all stickers you gain access to as a Nitro subscriber, also includes previews and descriptions of stickers. \
 __Link:__ [List Of Stickers](https://stickers.advaith.io/) \
@@ -259,6 +258,11 @@ __Credit:__ advaith#9121 (190916650143318016)
 > __Description:__ List of all Discord API libraries. \
 __Link:__ [List Of Libraries](https://libs.advaith.io/) \
 __Credit:__ advaith#9121 (190916650143318016)
+
+## **Creating & Growing Communities**
+__Description:__ A guide made by Jagrosh#4824 to help new server owners to create and grow their communities. \
+__Link:__ [Growing A Discord Server](https://gist.github.com/jagrosh/342324d7084c9ebdac2fa3d0cd759d10) \
+__Credit:__ Jagrosh#4824 (113156185389092864)
 
 ## **Discord Protocol Links**
 > __Description:__ List of all discord protocol links. \
