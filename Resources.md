@@ -654,6 +654,10 @@ __Link:__ [Powecord](https://powercord.dev/)
 > __Description:__ Generates a small list of random website URLs. \
 __Link:__ [Random Sites](https://www.randomlists.com/websites)
 
+## **Discord Flags**
+> __Description:__ A document full with all Discord flags and their meanings. \
+__Link:__ [Discord Flags](https://flags.lewistehminerz.dev/) \
+__Credit:__ LewisTehMinerz#1337 (96269247411400704)
 
 ## **Branding Style Guides**
 > __Description:__ A collection of different company branding, including Discords. \
