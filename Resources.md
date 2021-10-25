@@ -230,7 +230,7 @@ __Credit:__ The Displace team (owned by Panley#8008 | 249287049482338305)
 __Link:__ [The Coding Den](https://discord.gg/code) \
 __Credit:__ The Coding Den team (owned by obliv1on#1337 | 229334929614438400)
 
-[![Discord Testers](https://invidget.switchblade.xyz/discord-testers)](https://discord.gg/discord-testers)
+[![The Coding Den](https://invidget.switchblade.xyz/code)](https://discord.gg/code)
 
 ## **Discord Hotline**
 > __Description:__ A community for moderators to discuss moderation and Discord Meta. \
