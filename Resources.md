@@ -18,6 +18,10 @@ __Link:__ [Discord Blog](https://discord.com/blog)
 > __Description:__ The Unofficial Discord Subreddit. \
 __Link:__ [Discord Subreddit](https://www.reddit.com/r/discordapp/)
 
+## **Discord Help Center**
+__Description:__ An official Discord navigation page full with useful support articles on every topic. \
+__Link:__ [Discord Help Center](https://support.discord.com)
+
 ## **Client Downloads**
 > __Description:__ All official downloadable Discord clients. (Download Discord!) \
 __Link:__ [Discord Clients](https://discordapp.com/download)
