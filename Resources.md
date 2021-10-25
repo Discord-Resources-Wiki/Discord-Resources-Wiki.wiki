@@ -19,7 +19,7 @@ __Link:__ [Discord Blog](https://discord.com/blog)
 __Link:__ [Discord Subreddit](https://www.reddit.com/r/discordapp/)
 
 ## **Discord Help Center**
-__Description:__ An official Discord navigation page full with useful support articles on every topic. \
+> __Description:__ An official Discord navigation page full with useful support articles on every topic. \
 __Link:__ [Discord Help Center](https://support.discord.com)
 
 ## **Client Downloads**
@@ -264,7 +264,7 @@ __Link:__ [List Of Libraries](https://libs.advaith.io/) \
 __Credit:__ advaith#9121 (190916650143318016)
 
 ## **Creating & Growing Communities**
-__Description:__ A guide made by Jagrosh#4824 to help new server owners to create and grow their communities. \
+> __Description:__ A guide made by Jagrosh#4824 to help new server owners to create and grow their communities. \
 __Link:__ [Growing A Discord Server](https://gist.github.com/jagrosh/342324d7084c9ebdac2fa3d0cd759d10) \
 __Credit:__ Jagrosh#4824 (113156185389092864)
 
@@ -660,7 +660,7 @@ __Link:__ [Random Sites](https://www.randomlists.com/websites)
 __Link:__ [Website](https://brandingstyleguides.com/)
 
 ## **Jagrosh'S GitHub -> Discord Webhook Guide**
-__Description:__ A guide to integrate your GitHub projects to a Discord channel.  \
+> __Description:__ A guide to integrate your GitHub projects to a Discord channel.  \
 __Link:__ [Jagrosh'S GitHub -> Discord Webhook Guide](https://gist.github.com/jagrosh/5b1761213e33fc5b54ec7f6379034a22) \
 __Credit:__ jagrosh#4824 (113156185389092864)
 
