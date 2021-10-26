@@ -294,6 +294,17 @@ __Credit:__ [Ghostrider-05](https://gist.github.com/ghostrider-05)
 __Link:__ [Discord Build Logger](https://discord.sale/)  
 __Credit:__ Megumin#3530 (545581357812678656)
 
+## **All Official Discord Bots**
+> __Description:__ A list that contains all the bots that were made officially by Discord. \
+__Link:__ [All Official Bots](https://gist.github.com/GeneralSadaf/e58edfb8158df2680aa90ae897c2e327) \
+__Credit:__ GeneralSadaf#6313 (712626099141476383)
+
+## **All Discord Voice Activities**
+> __Description:__ A list that contains all Discord voice activities and their IDs. \
+__Link:__ [All Discord Voice Activities](https://gist.github.com/GeneralSadaf/42d91a2b6a93a7db7a39208f2d8b53ad) \
+__Credit:__ GeneralSadaf#6313 (712626099141476383)
+ 
+
 ## **Discord Assets**
 > __Description:__ All of Discord’s assets. \
 __Link:__ [Discord Assets](https://www.figma.com/community/file/992144378612759941/Discord-Resources) \
@@ -529,6 +540,10 @@ __Link:__ [Webhooks Creator](https://webhook.site/)
 ## **Docker**
 > __Description:__ Simplifies development processes. \
 __Link:__ [Docker](https://www.docker.com/)
+
+## **Markdown Guide**
+> __Description:__ The Markdown Guide is a free and open-source reference guide that explains how to use Markdown, the simple and easy-to-use markup language you can use to format virtually any document. \
+__Link:__ [Markdown Guide](https://www.markdownguide.org/)
 
 ## **Choose A License**
 > __Description:__ Choose a license for your open source project. \
