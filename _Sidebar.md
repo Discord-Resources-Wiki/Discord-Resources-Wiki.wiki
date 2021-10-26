@@ -9,7 +9,7 @@
 ### [Other Important Links](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#other-important-links)
 ### [Official Discord PDFs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#official-discord-pdfs)
 ### [Moderation](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
-### [Programs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation)
+### [Programs](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#programs)
 ### [Unofficial Servers](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-servers)
 ### [Unofficial Resources](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#unofficial-resources)
 ### [Bots: Information & Lists](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#bots-information--lists)
