@@ -765,7 +765,7 @@ __Link:__ [Malicious Links Database](https://urlhaus.abuse.ch/browse/)
 > __Description:__ These are APIs and tools to handle phishing attempts. \
 __Link(s):__ 
 [Got Phish](http://gotphish.com/) \
-[phish.surf](http://api.phish.surf/gimme-domains) \
+[phish.surf](https://api.hyperphish.com/gimme-domains) \
 [Phish Report](https://phish.report/) \
 [Phish Sinking Yachts](https://phish.sinking.yachts/docs) \
 [Anti - Fish API](https://anti-fish.bitflow.dev/) (credit: ByteAlex#2706 - 218508002255306752) \
