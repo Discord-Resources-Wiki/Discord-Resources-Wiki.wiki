@@ -467,7 +467,7 @@ __Credit:__ Rauf#3543 (172557961133162496)
 
 ### **Tone Indicator Bot:**
 > __Description:__ Find and understand tone indicators. \
-__Link:_ [Invite Tone Indicator](https://discord.com/api/oauth2/authorize?client_id=896001578388033536&scope=applications.commands) \
+__Link:__ [Invite Tone Indicator](https://discord.com/api/oauth2/authorize?client_id=896001578388033536&scope=applications.commands) \
 __Credit:__ Teekeks#0001 (173815235243802624)
  
 ### **Tunes Ninja:**
