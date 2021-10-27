@@ -211,12 +211,6 @@ __Credit:__ Discord Networking team (owned by NaviKing#3820 | 200987752794292224
 
 [![Discord Networking](https://invidget.switchblade.xyz/networking)](https://discord.gg/networking)
 
-## **The Fish Project**
-> __Description:__ Providing early detection of new phishing attacks before they can be used to harm users. \
-__Link:__ [Discord Fish](https://discord.gg/U596sjVwGy) (access request required) \
-__Credit:__ The Fish Project team (owned by cactus#0523 | 459235187469975572)
-
-[![Discord Fish](https://invidget.switchblade.xyz/U596sjVwGy)](https://discord.gg/U596sjVwGy)
 
 ## **Displace** 
 > __Description:__ The biggest Discord meta community. Get all your Discord news, help, and resources for your community. \
@@ -237,6 +231,10 @@ __Credit:__ The Coding Den team (owned by obliv1on#1337 | 229334929614438400)
 __Link:__ (only by referral) \
 __Credit:__ Discord Hotline team (owned by CryptikLemur#0001 | 108432868149035008)
 
+## **The Fish Project**
+> __Description:__ Providing early detection of new phishing attacks before they can be used to harm users. \
+__Link:__ (only by referral) (access request required) \
+__Credit:__ The Fish Project team (owned by cactus#0523 | 459235187469975572)
 
 ## **Dev Hub**
 > __Description:__ A community to bring developers and proficients together to share ideas and talk (discord) meta. \
