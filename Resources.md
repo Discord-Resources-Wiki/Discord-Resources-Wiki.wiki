@@ -625,6 +625,10 @@ __Link:__ [Tone Indicators](https://toneindicators.carrd.co/)
 __Link:__ [Discord Tools](https://discordtools.io/) \
 __Credit:__ Coding#0001 (276544649148235776)
 
+## **Discord Toolbox**
+> __Description:__ Discord tools such as Discord status updates, experiments info and servers/snowflakes lookup. \
+__Link:__ [Discord Toolbox](https://distools.app/) 
+
 ## **Discord Invite Info:**
 > __Description:__ Shows info about a guild using an invitation. \
 __Link:__ [Discord Invite Info](https://discordinvite.info/)
