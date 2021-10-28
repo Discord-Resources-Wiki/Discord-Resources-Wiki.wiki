@@ -96,6 +96,12 @@ __Link:__ [Discord Bugs](https://bugs.discord.com/)
 > __Description:__ Discord’s official resources for moderators, written by moderators. \
 __Link:__ [Discord Moderator Academy](https://dis.gd/moderation)
 
+## **Discord Open - Source**
+> __Description:__ This is the source list of OSS communities that use and live on Discord. \
+__Link(s):__
+[Discord Open Source](https://discord.com/open-source) \
+[Discord Open Source Github](https://github.com/discord/discord-open-source)
+
 ## **Discord Branding**  
 > __Description:__ Discord’s branding assets and guidelines. \
 __Link:__ [Discord Branding](https://dis.gd/branding)
