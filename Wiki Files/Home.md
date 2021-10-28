@@ -7,4 +7,3 @@ Welcome to the **Discord Resources** wiki!
 # [[Resources]]
 
 # [Contributors & Contribution](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Contributors-&-Contribution)
-
