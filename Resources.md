@@ -308,6 +308,9 @@ __Credit:__ GeneralSadaf#6313 (712626099141476383)
 __Link:__ [All Discord Voice Activities](https://gist.github.com/GeneralSadaf/42d91a2b6a93a7db7a39208f2d8b53ad) \
 __Credit:__ GeneralSadaf#6313 (712626099141476383)
  
+## **Discord Top Servers Stats**
+> __Description:__ A Docs spreadsheet with hourly members stats of the biggest servers on Discord. \
+__Link:__ [Discord Top Servers Stats](https://docs.google.com/spreadsheets/d/1gRQ44Goa8x_M714pSmPXLHW3BAK5LzWzRn1MVXPeVn4/edit#gid=0)
 
 ## **Discord Assets**
 > __Description:__ All of Discord’s assets. \
