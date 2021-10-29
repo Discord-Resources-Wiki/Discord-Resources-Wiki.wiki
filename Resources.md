@@ -718,7 +718,8 @@ __Link:__ [waifu2x](http://waifu2x.udp.jp/)
 > __Description:__ Self explanatory. \
 __Link(s):__ 
 [Docs](https://docs.github.com/en) \
-[Guides](https://guides.github.com/)
+[Guides](https://guides.github.com/) \
+[Community Help](https://github.community/)
 
 ## **Heroicons**
 > __Description:__ Beautiful hand-crafted SVG icons. \
