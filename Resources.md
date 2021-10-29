@@ -513,9 +513,9 @@ __Credit:__  Panley#8008 (249287049482338305)
 __Link:__ [Dragory’s Role Colour Preview](https://dragory.github.io/role-preview-for-discord/) \
 __Credit:__  Dragory#0001 (106391128718245888)
 
-## **Folder Gradient Creator**
-> __Description:__ An easy server folder gradient creator to help stylise your server folders. \
-__Link:__ [Folder Gradient Creator](https://disgradient.vanished.rocks/) \
+## **Disgradient**
+> __Description:__ An easy to use tool to help create a gradient for your Discord folders, roles and more. \
+__Link:__ [Disgradient](https://disgradient.vanished.rocks/) \
 __Credit:__ Vanished#9049 (267025484028706816)
 
 ## **Discord Data Package Explorer**
