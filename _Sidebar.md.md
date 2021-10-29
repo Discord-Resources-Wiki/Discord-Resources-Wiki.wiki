@@ -16,7 +16,7 @@
 ### [Best Discord Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#best-discord-bots)
 [Moderation](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#moderation-1) \
 [ModMail](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#modmail) \
-[Utility Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#modmail) 
+[Utility Bots](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#utility-bots) 
 ### [Useful Utilities](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#useful-utilities)
 [Other](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#useful-utilities) \
 [Phishing Related](https://github.com/rydixulous/Discord-Resources-n-More/wiki/Resources#phishing-related) \
